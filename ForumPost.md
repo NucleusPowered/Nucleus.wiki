@@ -20,5 +20,7 @@ The plan for Nucleus and some of Hassan's other plugins is as follows:
 
 Nucleus is a work in progress.
 
+***
+
 GitHub: https://github.com/NucleusPowered/Nucleus.git
 TeamCity CI builds: https://teamcity.drnaylor.co.uk/
