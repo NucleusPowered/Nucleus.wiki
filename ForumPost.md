@@ -22,6 +22,8 @@ Nucleus is a work in progress, but we'd love the help and feedback!
 
 ***
 
+We're on IRC! [irc.esper.net](http://esper.net/publicirc.php) - channel #nucleus
+
 Visit us on GitHub: https://github.com/NucleusPowered/Nucleus
 
 Want to try out the latest features? Try our latest builds on TeamCity: https://teamcity.drnaylor.co.uk/
