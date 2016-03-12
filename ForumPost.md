@@ -1,7 +1,7 @@
 Nucleus: The Ultimate Essentials Plugin - a joint project between @dualspiral and @HassanS6000
 ===
 
-Nucleus is everything you want from, and love about, essentials plugins and more. Built from the ground up on @dualspiral's QuickStart foundation to be modular and extremely configurable - Nucleus takes EssentialCmds and puts it on steroids!
+Nucleus is everything you want from, and love about, essentials plugins and more. Built from the ground up on dualspiral's QuickStart foundation to be modular and extremely configurable - Nucleus takes EssentialCmds and puts it on steroids!
 
 Nucleus has the following exciting features:
 
@@ -11,12 +11,12 @@ Nucleus has the following exciting features:
 * Warmups, cooldowns and charging options for many of the commands.
 * An API to allow other plugins to hook into Nucleus.
 
-The plan for Nucleus and some of @HassanS6000's other plugins is as follows:
+The plan for Nucleus and some of HassanS6000's other plugins is as follows:
 
 * While Nucleus is being completed and brought up to feature parity, EssentialCmds will continue to receive bug fix updates (and possibly the occasional feature). 
 * Once Nucleus has everything EssentialCmds contains, EssentialCmds will be discontinued.
 * Kits has been integrated into Nucleus, and will be discontinued as a separate plugin.
-* Some of @HassanS6000's other plugins will be integrated into Nucleus - these all will be announced soon.
+* Some of HassanS6000's other plugins will be integrated into Nucleus - these all will be announced soon.
 
 Nucleus is a work in progress, but we'd love the help and feedback!
 
