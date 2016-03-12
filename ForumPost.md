@@ -1,7 +1,7 @@
 Nucleus: The Ultimate Essentials Plugin - a joint project between @dualspiral and @HassanS6000
 ===
 
-Nucleus is everything you want from, and love about, essentials plugins and more. Built from the ground up on dualspiral's QuickStart foundation to be modular and extremely configurable - Nucleus takes EssentialCmds and puts it on steroids!
+Nucleus is everything you want from, and love about, essentials plugins and more. Built from the ground up on @dualspiral's QuickStart foundation to be modular and extremely configurable - Nucleus takes EssentialCmds and puts it on steroids!
 
 Nucleus has the following exciting features:
 
